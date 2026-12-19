@@ -1,0 +1,37 @@
+{
+  "title": "WebApp QA Audit Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "url": {
+      "title": "Target Public URL",
+      "type": "string",
+      "description": "Public http:// or https:// URL to audit (private/loopback IPs are blocked for safety).",
+      "editor": "textfield",
+      "prefill": "https://example.com"
+    },
+    "checkLinks": {
+      "title": "Check Outbound & Internal Links",
+      "type": "boolean",
+      "description": "Runs bounded HEAD/GET checks on unique links extracted from the page.",
+      "default": true
+    },
+    "maxLinks": {
+      "title": "Max Links to Verify",
+      "type": "integer",
+      "description": "Maximum number of links to verify (0 to 50).",
+      "default": 15,
+      "minimum": 0,
+      "maximum": 50
+    },
+    "timeoutMs": {
+      "title": "Request Timeout (ms)",
+      "type": "integer",
+      "description": "Per-request timeout in milliseconds (2000 to 25000).",
+      "default": 10000,
+      "minimum": 2000,
+      "maximum": 25000
+    }
+  },
+  "required": ["url"]
+}
