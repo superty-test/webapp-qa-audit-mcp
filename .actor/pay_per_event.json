@@ -1,0 +1,18 @@
+{
+  "payPerEvent": [
+    {
+      "eventName": "audit-page",
+      "eventTitle": "Full Page QA Audit",
+      "eventDescription": "Performs a deterministic SEO, accessibility, security header, viewport, and script-balance audit on one public URL and returns a compact AI-ready JSON report.",
+      "eventPriceUsd": 0.02,
+      "isPrimaryEvent": true
+    },
+    {
+      "eventName": "link-check",
+      "eventTitle": "Link Verification Check",
+      "eventDescription": "Verifies one unique internal or external link for HTTP errors (4xx/5xx) or timeouts.",
+      "eventPriceUsd": 0.002,
+      "isPrimaryEvent": false
+    }
+  ]
+}
