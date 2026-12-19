@@ -1,0 +1,36 @@
+{
+  "actorSpecification": 1,
+  "name": "webapp-qa-audit-mcp",
+  "title": "WebApp QA Audit MCP - Anti-Hallucination Site Checker",
+  "description": "Fast, token-efficient web QA auditor for AI coding agents and MCP workflows. Verifies HTTP status, SEO/OpenGraph tags, canonical, mobile viewport, accessibility basics, security headers, inline script balance, and broken links with deterministic JSON output.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "QA Audit Reports",
+      "views": {
+        "overview": {
+          "title": "Audit Overview",
+          "transformation": {
+            "fields": ["url", "score", "httpStatus", "issueCount", "brokenLinkCount", "auditedAt"]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "url": { "label": "URL", "format": "link" },
+              "score": { "label": "Score (0-100)", "format": "number" },
+              "httpStatus": { "label": "HTTP", "format": "number" },
+              "issueCount": { "label": "Issues", "format": "number" },
+              "brokenLinkCount": { "label": "Broken Links", "format": "number" },
+              "auditedAt": { "label": "Audited At", "format": "date" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
