@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "QA audit report",
+  "description": "One audit report per run, stored in the default dataset.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Audit report",
+      "description": "The audit report item in the default dataset.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}
